@@ -1,0 +1,7 @@
+FM-Money||
+2026-12-01|1,00||Valid
+2026-12-02|12 34,50||Bad grouping
+2026-12-03|2.50|oops|Bad balance
+2026-12-04|0.000000001||Scale nine
+2026-12-05|10000000000000000||Too large
+2026-12-06|||Missing amount

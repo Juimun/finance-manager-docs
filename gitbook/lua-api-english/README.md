@@ -1,0 +1,28 @@
+# Lua API · English
+
+Start with a working script and synthetic input. Choose a topic to check the contract or diagnose a skipped transaction.
+
+* [Connect your Scripts folder](welcome.md)
+  * [A working parser](welcome/basic-script.md)
+  * [Logging without statement data](welcome/basic-logging.md)
+* [Parser order and data flow](matching.md)
+* [Parser contract](parser-contract.md)
+* [Migrating monetary amounts](money-migration.md)
+* [Sandbox](sandbox.md)
+* [API methods](api-methods.md)
+  * [contains](api-methods/contains.md)
+  * [starts_with / ends_with](api-methods/starts-with-ends-with.md)
+  * [replace](api-methods/replace.md)
+  * [trim](api-methods/trim.md)
+  * [split](api-methods/split.md)
+  * [lines](api-methods/lines.md)
+  * [upper / lower](api-methods/upper-lower.md)
+  * [string.match](api-methods/string-match.md)
+  * [parse_date](api-methods/parse-date.md)
+  * [amount_parts / parse_decimal](api-methods/amounts.md)
+  * [make_metadata](api-methods/make-metadata.md)
+  * [make_transaction](api-methods/make-transaction.md)
+  * [bank_table](api-methods/bank-table.md)
+* [Field values](enums.md)
+* [Troubleshooting](debugging.md)
+* [Changes for script authors](changes.md)
